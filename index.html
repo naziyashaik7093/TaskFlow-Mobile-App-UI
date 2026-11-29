@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Mobile App UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div class="brand"><span class="brand-mark">✦</span> TaskFlow</div>
+      <p class="eyebrow">MOBILE APP UI/UX CONCEPT</p>
+      <h1>Make every day<br><span>count.</span></h1>
+      <p class="lead">A simple, friendly space to plan tasks, build focus and track progress.</p>
+      <div class="chips"><span>Clean layout</span><span>Easy navigation</span><span>Consistent design</span></div>
+    </header>
+    <section class="screens" aria-label="TaskFlow app screens">
+      <article class="phone">
+        <div class="device"><div class="notch"></div>
+          <div class="screen welcome">
+            <div class="logo-orb"><span>✓</span></div>
+            <h2>TaskFlow</h2><p class="muted">Organize your tasks.<br>Make room for life.</p>
+            <div class="welcome-art"><div class="art-circle"></div><div class="art-card">✦ &nbsp; Plan your day</div><div class="art-card small">✓ &nbsp; Stay focused</div></div>
+            <button class="primary" data-go="home">Get Started</button><button class="ghost" data-go="home">Log in</button>
+          </div>
+        </div><h3>01 · Welcome</h3><p class="screen-desc">Friendly introduction and clear entry point.</p>
+      </article>
+      <article class="phone">
+        <div class="device"><div class="notch"></div>
+          <div class="screen home" id="home">
+            <div class="topline"><div><p class="muted tiny">MONDAY, NOV 29</p><h2>Hello, Alex! <span>👋</span></h2></div><div class="avatar">A</div></div>
+            <p class="muted">Let's make today count.</p>
+            <div class="progress-card"><p>Today's progress</p><strong>4 of 8 tasks</strong><div class="progress"><span></span></div><small>You're making great progress!</small></div>
+            <h3>Quick access</h3>
+            <button class="quick purple" data-go="tasks"><span class="quick-icon">✓</span><span><b>My Tasks</b><small>8 tasks today</small></span><span class="arrow">›</span></button>
+            <button class="quick yellow" data-go="tasks"><span class="quick-icon">▦</span><span><b>Calendar</b><small>Plan your schedule</small></span><span class="arrow">›</span></button>
+            <button class="quick white" data-go="stats"><span class="quick-icon">▥</span><span><b>Statistics</b><small>Track your progress</small></span><span class="arrow">›</span></button>
+            <nav><span class="active">⌂<small>Home</small></span><span data-go="tasks">☷<small>Tasks</small></span><span data-go="stats">▥<small>Stats</small></span><span>♙<small>Profile</small></span></nav>
+          </div>
+        </div><h3>02 · Dashboard</h3><p class="screen-desc">Overview of the day and quick navigation.</p>
+      </article>
+      <article class="phone">
+        <div class="device"><div class="notch"></div>
+          <div class="screen tasks" id="tasks">
+            <div class="topline"><div><p class="muted tiny">YOUR WORKSPACE</p><h2>My Tasks</h2></div><div class="avatar">⋯</div></div><p class="muted">Stay on top of everything.</p>
+            <div class="tabs"><span class="selected">Today</span><span>Upcoming</span><span>Done</span></div>
+            <div class="task-item"><span class="check"></span><div><b>Review project</b><small>Work · 10:00 AM</small></div><label class="high">High</label></div>
+            <div class="task-item done"><span class="check checked">✓</span><div><b>Read 20 pages</b><small>Personal · 1:00 PM</small></div></div>
+            <div class="task-item"><span class="check"></span><div><b>Practice design</b><small>Learning · 4:00 PM</small></div><label class="medium">Medium</label></div>
+            <div class="task-item"><span class="check"></span><div><b>Plan tomorrow</b><small>Personal · 8:00 PM</small></div></div>
+            <button class="primary add" id="addTask">＋ Add new task</button>
+            <nav><span data-go="home">⌂<small>Home</small></span><span class="active">☷<small>Tasks</small></span><span data-go="stats">▥<small>Stats</small></span><span>♙<small>Profile</small></span></nav>
+          </div>
+        </div><h3>03 · Task list</h3><p class="screen-desc">Task cards, categories and priorities.</p>
+      </article>
+      <article class="phone">
+        <div class="device"><div class="notch"></div>
+          <div class="screen stats" id="stats">
+            <div class="topline"><div><p class="muted tiny">YOUR ACTIVITY</p><h2>Statistics</h2></div><div class="avatar">⋯</div></div><p class="muted">Your progress at a glance.</p>
+            <div class="stats-card"><small>Completed this week</small><strong>18 tasks</strong><p>↑ 12% from last week</p></div>
+            <h3>Weekly activity</h3><div class="chart"><div class="bar" style="height:45%"><small>M</small></div><div class="bar" style="height:70%"><small>T</small></div><div class="bar" style="height:35%"><small>W</small></div><div class="bar" style="height:90%"><small>T</small></div><div class="bar" style="height:60%"><small>F</small></div><div class="bar mutedbar" style="height:30%"><small>S</small></div><div class="bar mutedbar" style="height:25%"><small>S</small></div></div>
+            <h3>Task progress</h3><div class="progress-row"><div class="donut"><span>75%</span></div><div class="legend"><span><i class="dot purple-dot"></i>Completed</span><span><i class="dot lime-dot"></i>In progress</span><span><i class="dot gray-dot"></i>Pending</span></div></div>
+            <nav><span data-go="home">⌂<small>Home</small></span><span data-go="tasks">☷<small>Tasks</small></span><span class="active">▥<small>Stats</small></span><span>♙<small>Profile</small></span></nav>
+          </div>
+        </div><h3>04 · Statistics</h3><p class="screen-desc">Visual feedback for productivity and progress.</p>
+      </article>
+    </section>
+    <section class="design-notes"><h2>Design principles</h2><div class="notes-grid"><div><b>01 · Visual hierarchy</b><p>Clear headings, meaningful cards and key actions.</p></div><div><b>02 · Consistency</b><p>Shared colors, shapes, typography and navigation.</p></div><div><b>03 · Usability</b><p>Simple interactions and uncluttered screens.</p></div><div><b>04 · Accessibility</b><p>Readable contrast, spacing and touch-friendly controls.</p></div></div></section>
+    <footer>TaskFlow · UI/UX Student Design Concept</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
